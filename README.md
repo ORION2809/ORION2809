@@ -98,6 +98,19 @@
 <img src="assets/orion-divider.svg" alt="" width="100%" />
 </div>
 
+## Nacre Chat
+
+Nacre Chat is an open-source messenger for post-quantum encrypted chats and calls between people, on a server of your own. It isn't an AI chatbot or a plugin for one.
+
+- **The code:** [ORION2809/PQC](https://github.com/ORION2809/PQC), free under the Apache License 2.0
+- **How it works, in moving 3D:** [the website](https://orion2809.github.io/PQC/)
+- **What it is, and what it isn't:** [the facts on one page](https://orion2809.github.io/PQC/about/)
+- **Run it yourself:** [one Ubuntu server, one script](https://orion2809.github.io/PQC/self-host-encrypted-chat/)
+
+It's early work. No outside expert has reviewed it yet, so please don't rely on it for anything sensitive.
+
+Nacre Chat is built by Shreyas Suvarna, an AI and machine learning engineer from India. AI helps to build it.
+
 <div align="center">
 
 ## ⚡ Latest Launch Bay
